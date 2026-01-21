@@ -33,11 +33,11 @@ export default function Tips() {
             <h2 className="section-title">Beginner Guidelines</h2>
 
             {/* Nutrition Card */}
-            <div className="rounded-2xl p-6 mb-4 bg-gradient-to-br from-accent-emerald to-green-600">
+            <div className="glass-card p-6 mb-4">
                 <h3 className="flex items-center gap-2 text-lg font-semibold text-white mb-4">
                     <span>🍎</span> Nutrition Basics
                 </h3>
-                <ul className="space-y-2 text-white/90 text-sm">
+                <ul className="space-y-2 text-neutral-400 text-sm">
                     <li>• Eat 1.6-2.2g protein per kg bodyweight daily</li>
                     <li>• Consume protein within 2 hours post-workout</li>
                     <li>• Stay hydrated: 3-4 liters water daily</li>
@@ -46,11 +46,11 @@ export default function Tips() {
             </div>
 
             {/* Recovery Card */}
-            <div className="rounded-2xl p-6 mb-4 bg-gradient-to-br from-accent-purple to-accent-pink">
+            <div className="glass-card p-6 mb-4">
                 <h3 className="flex items-center gap-2 text-lg font-semibold text-white mb-4">
                     <span>😴</span> Recovery Tips
                 </h3>
-                <ul className="space-y-2 text-white/90 text-sm">
+                <ul className="space-y-2 text-neutral-400 text-sm">
                     <li>• Sleep 7-9 hours per night for muscle growth</li>
                     <li>• Take rest days seriously — muscles grow during rest</li>
                     <li>• Stretch for 5-10 min after every workout</li>
@@ -59,11 +59,11 @@ export default function Tips() {
             </div>
 
             {/* Progress Card */}
-            <div className="rounded-2xl p-6 mb-4 bg-gradient-to-br from-accent-orange to-yellow-500">
+            <div className="glass-card p-6 mb-4">
                 <h3 className="flex items-center gap-2 text-lg font-semibold text-white mb-4">
                     <span>📈</span> Progress Tips
                 </h3>
-                <ul className="space-y-2 text-white/90 text-sm">
+                <ul className="space-y-2 text-neutral-400 text-sm">
                     <li>• Focus on form before adding weight</li>
                     <li>• Progress slowly: 5-10% increase per week</li>
                     <li>• Warm up 5-10 min before every session</li>
@@ -72,11 +72,11 @@ export default function Tips() {
             </div>
 
             {/* Safety Card */}
-            <div className="rounded-2xl p-6 mb-6 bg-gradient-to-br from-red-500 to-red-600">
+            <div className="glass-card p-6 mb-6">
                 <h3 className="flex items-center gap-2 text-lg font-semibold text-white mb-4">
                     <span>⚠️</span> Safety First
                 </h3>
-                <ul className="space-y-2 text-white/90 text-sm">
+                <ul className="space-y-2 text-neutral-400 text-sm">
                     <li>• Always warm up properly before lifting</li>
                     <li>• Use a spotter for heavy compound lifts</li>
                     <li>• Don't ego lift — use appropriate weight</li>
