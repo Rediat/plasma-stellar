@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Base Styles - Molten Mariner Theme ===== */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.95);
+  background-color: #121212;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #121212;
+}
+
+/* ===== Mobile Viewport Fix ===== */
+@supports (height: 100dvh) {
+  body {
+    min-height: 100dvh;
+  }
+}
+
+/* Safe Area Insets for Mobile */
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* ===== Custom Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a4a;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4ade80;
+}
+
+/* ===== Component Styles ===== */
+@layer components {
+
+  /* Glass Card - Clean Molten Style */
+  .glass-card {
+    @apply bg-neutral-800 rounded-2xl border border-neutral-700 shadow-lg;
+    background: rgba(30, 30, 30, 0.95);
+  }
+
+  /* Progress Bar */
+  .progress-bar {
+    @apply h-2 bg-neutral-700 rounded-full overflow-hidden;
+  }
+
+  .progress-bar-fill {
+    @apply h-full bg-gradient-to-r from-primary-400 to-primary-500 rounded-full transition-all duration-500;
+  }
+
+  /* Nav Item */
+  .nav-item {
+    @apply flex flex-col items-center justify-center py-2 px-3 rounded-xl transition-all duration-200;
+  }
+
+  .nav-item-active {
+    @apply text-primary-400;
+  }
+
+  .nav-item-inactive {
+    @apply text-neutral-500 hover:text-neutral-300;
+  }
+
+  /* Section Title */
+  .section-title {
+    @apply text-xs font-bold text-neutral-500 uppercase tracking-wider mb-3;
+  }
+
+  /* Stat Value */
+  .stat-value {
+    @apply text-2xl font-bold text-white;
+  }
+
+  /* Text Gradients - Green Theme */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-400 to-primary-500 bg-clip-text text-transparent;
+  }
+
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent;
+  }
+
+  /* Button Primary - Green */
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-500 to-primary-600 text-white font-semibold rounded-xl shadow-lg shadow-primary-500/25 hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-all;
+  }
+
+  /* Input Field */
+  .input-field {
+    @apply w-full px-4 py-3 bg-neutral-800 border border-neutral-700 rounded-xl text-white placeholder-neutral-500 focus:border-primary-500 focus:ring-1 focus:ring-primary-500 outline-none transition-all;
+  }
+}
+
+/* ===== Utility Classes ===== */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
